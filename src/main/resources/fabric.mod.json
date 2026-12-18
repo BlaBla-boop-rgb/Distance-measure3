@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "streckenmesser",
+  "version": "${version}",
+  "name": "Streckenmesser",
+  "description": "Strecken (z. B. Tunnel) messen und farbig markieren. Taste M oder /strecke öffnet das Menü.",
+  "authors": [
+    "Du"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.streckenmesser.Streckenmesser"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "streckenmesser.mixins.json"
+  ]
+}

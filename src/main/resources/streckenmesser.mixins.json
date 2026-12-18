@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "de.streckenmesser.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GameRendererMixin",
+    "LevelRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
